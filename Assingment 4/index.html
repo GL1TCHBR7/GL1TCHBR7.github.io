@@ -10,19 +10,35 @@ Course: INFT1206 Web Development Fundamentals
 Assignment: Assignment 4 Part 1 - Silly Story Generator
 Date: December 2026
 -->
-<div>
-  <label for="custom-name">Enter custom name:</label>
-  <input id="custom-name" type="text" placeholder="" />
-</div>
-<fieldset>
-  <legend>Choose locale:</legend>
-  <label for="us">US</label
-  ><input id="us" type="radio" name="uk-us" value="us" checked />
-  <label for="uk">UK</label
-  ><input id="uk" type="radio" name="uk-us" value="uk" />
-</fieldset>
-<div>
-  <button class="generate">Generate random story</button>
-</div>
-<!-- Thanks a lot to Willy Aguirre for his help with the code for this assessment -->
-<p class="story"></p>
+
+
+<title>Silly Story Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div>
+        <label for="custom-name">Enter custom name:</label>
+        <input id="custom-name" type="text">
+    </div>
+<!-- User selects either US or UK units -->
+    <fieldset>
+        <legend>Choose locale:</legend>
+
+        <label for="us">US</label>
+        <input id="us" type="radio" name="uk-us" value="us" checked>
+
+        <label for="uk">UK</label>
+        <input id="uk" type="radio" name="uk-us" value="uk">
+    </fieldset>
+<!-- Button used to generate a random story -->
+    <div>
+        <button class="generate">Generate random story</button>
+    </div>
+<!-- Generated story will be displayed here -->
+    <p class="story"></p>
+
+    <script src="main.js"></script>
+
+</body>
+</html>
