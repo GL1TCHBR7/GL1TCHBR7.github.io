@@ -41,8 +41,14 @@ button {
 }
 
 .thumb-bar img {
-  display: block;
-  width: 20%;
-  float: left;
-  cursor: pointer;
+display: block;
+    width: 20%;
+    float: left;
+    cursor: pointer;
+    border: 1px solid #999;
+    box-sizing: border-box;
+}
+
+.thumb-bar img:hover {
+    border: 2px solid blue;
 }
