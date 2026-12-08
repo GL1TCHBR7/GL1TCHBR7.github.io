@@ -28,4 +28,38 @@ const images = [
   }
 ];
 
+// Base URL for images
+const baseURL =
+  "images/";
+// Create thumbnails
+for (const image of images) {
+  const newImage = document.createElement("img");
 
+  newImage.src = baseURL + image.filename;
+  newImage.alt = image.alt;
+
+  thumbBar.appendChild(newImage);
+
+  newImage.addEventListener("click", () => {
+    updateDisplayedImage(newImage);
+  });
+}
+
+// Update displayed image
+function updateDisplayedImage(image) {
+  displayedImage.src = image.src;
+  displayedImage.alt = image.alt;
+}
+
+// Darken / Lighten button
+btn.addEventListener("click", () => {
+  if (btn.className === "dark") {
+    btn.textContent = "Lighten";
+    overlay.style.backgroundColor = "rgb(0 0 0 / 50%)";
+    btn.className = "";
+  } else {
+    btn.textContent = "Darken";
+    overlay.style.backgroundColor = "rgb(0 0 0 / 0%)";
+    btn.className = "dark";
+  }
+});
