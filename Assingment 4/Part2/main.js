@@ -31,7 +31,7 @@ const images = [
 // Base URL for images
 const baseURL =
   "images/";
-// Create thumbnails
+// Creating thumbnails
 for (const image of images) {
   const newImage = document.createElement("img");
 
